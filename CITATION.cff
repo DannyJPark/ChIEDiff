@@ -58,7 +58,7 @@ references:
   - type: unpublished
     status: in-preparation
     title: >-
-      ChIEDiff: Physicochemical Interaction Energy-Driven Diffusion for
+      ChIEDiff: Chemistry-Gated Interaction Energy-Driven Diffusion for
       Docking-Consistent Structure-Based 3D Molecular Generation
     authors:
       - family-names: Park
