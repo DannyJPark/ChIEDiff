@@ -102,16 +102,6 @@ torch-scatter 2.0.9, RDKit 2024.03.6, NumPy 1.23.1, Open Babel 3.1.1. Evaluation
 AutoDock Vina 1.2.2, Meeko 0.6.1, SMINA, GNINA 1.1, PLIP 3.0.0, PoseCheck 1.3.1,
 ProLIF 2.2.0, PoseBusters 0.6.5.
 
-Four things that change the numbers if you get them wrong:
-
-- Set `OMP_NUM_THREADS=1`. The sampler does not reproduce individual molecules in any case.
-- ProLIF must be 2.2.0. Version 2.1.0 changed the hydrophobic SMARTS: 2.04 contacts per
-  molecule against 1.44.
-- Measure against `data/test_set_chainfix`. Twelve receptors encode their chain copies only
-  in the segID column, which Biopython ignores.
-- Cohorts are not interchangeable: 9,999 sampled, 9,857 exported, 8,340 docking-successful,
-  8,069 strict. Each table states its own n.
-
 ## Built on
 
 [TargetDiff](https://github.com/guanjq/targetdiff) and
