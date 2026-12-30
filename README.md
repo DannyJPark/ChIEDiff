@@ -57,8 +57,10 @@ See [`data/README.md`](data/README.md).
 jupyter notebook reproduction.ipynb
 ```
 
-The notebook prints every table in the paper from the summary CSVs in `results/`, with the
-paper's rows, columns and rounding. Its last section, Metrics Summary, recomputes this work's
+The notebook prints the paper's result tables from the summary CSVs in `results/`, with the
+paper's rows, columns and rounding: scoring and redocking, interactions and clashes, and the
+ablation, then the supplementary tables with the full mean and median statistics and the
+cohort sizes. Its last section, Metrics Summary, recomputes this work's
 cohort counts, properties, ring sizes and Vina scores from the generated molecules.
 
 ## Training
