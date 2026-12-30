@@ -2,11 +2,16 @@
 
 [Project overview](https://dannyjpark.github.io/research/chiediff/) · [Reproduction notebook](reproduction.ipynb) · [Data and weights](https://doi.org/10.5281/zenodo.23029438)
 
-Manuscript submitted to Journal of Cheminformatics, October 2026.
+Manuscript in preparation for the ISMB/ECCB 2027 proceedings.
 
 <p align="center">
-  <img src="docs/assets/sampling_trajectory.gif" width="640"
-       alt="ChIEDiff sampling one molecule in a test pocket, from noise at T = 1000 to the generated molecule">
+  <img src="docs/assets/sampling_trajectory.gif" width="840"
+       alt="ChIEDiff sampling one molecule in each of two test pockets, 1AI4 and 14GS, from noise at T = 1000 to the generated molecules">
+</p>
+<p align="center">
+  <sub>Sampling trajectories of the two ChIEDiff molecules in the paper's case study: penicillin G acylase
+  (PDB 1AI4, left) and glutathione S-transferase P (PDB 14GS, right). Dashed lines in the last frame are
+  the hydrogen bonds and hydrophobic contacts detected by ProLIF.</sub>
 </p>
 
 A pocket-conditioned 3D diffusion model that adds a chemistry-gated, Vina-derived
