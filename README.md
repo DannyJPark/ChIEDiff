@@ -10,8 +10,9 @@ Manuscript in preparation for the ISMB/ECCB 2027 proceedings.
 </p>
 <p align="center">
   <sub>Sampling trajectories of the two ChIEDiff molecules in the paper's case study: penicillin G acylase
-  (PDB 1AI4, left) and glutathione S-transferase P (PDB 14GS, right). Dashed lines in the last frame are
-  the hydrogen bonds and hydrophobic contacts detected by ProLIF.</sub>
+  (PDB 1AI4, left) and glutathione S-transferase P (PDB 14GS, right). Dashed lines on the
+  generated molecules are the hydrogen bonds and hydrophobic contacts detected by ProLIF. The last frame
+  overlays the Vinardo-redocked pose in dark grey, with its symmetry-corrected heavy-atom RMSD below.</sub>
 </p>
 
 A pocket-conditioned 3D diffusion model that adds a chemistry-gated, Vina-derived
